@@ -1,0 +1,13 @@
+Sales Analysis Rules:
+- Compare month-wise sales trends
+- A drop greater than 10 percent is significant
+- Continuous growth indicates strong performance
+
+Business Interpretation:
+- High quantity but low revenue suggests discounts
+- Low quantity but high revenue suggests premium pricing
+- Sudden drops may indicate seasonality
+
+Visualization:
+- Line charts show trends over time
+- Bar charts compare monthly performance
